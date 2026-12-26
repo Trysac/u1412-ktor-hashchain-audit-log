@@ -9,4 +9,5 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ### Added
 
+- Added `AuditLog`, `AuditChain`, `AuditExport` and `VerificationResult`: an append-only, SHA-256 hash-chained audit log with verification that reports the first broken entry, and export with the head hash for offline verification.
 - Initial project structure from the factory utility template.
